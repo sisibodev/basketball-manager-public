@@ -1,0 +1,19 @@
+{
+    "name": "Basketball.Unity.Editor",
+    "rootNamespace": "Basketball.Unity.Editor",
+    "references": [
+        "Basketball.Sim",
+        "Basketball.Unity"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

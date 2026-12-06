@@ -1,0 +1,17 @@
+# 은퇴 선수 공유 서버 (README.md의 처음 한 번 설정을 먼저)
+name = "retiree-share"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+DAILY_UPLOAD_LIMIT = "30"   # 올리기 키 하나가 하루(UTC)에 올릴 수 있는 수
+
+# npx wrangler d1 create retiree-share 가 알려 주는 database_id를 아래에 넣는다
+[[d1_databases]]
+binding = "DB"
+database_name = "retiree-share"
+database_id = "987cdfb5-9a19-45b5-87fd-c1d2f73a36ee"
+
+# 비밀 값은 여기에 쓰지 않는다:
+#   npx wrangler secret put UPLOAD_KEYS   (지인 빌드에 들어갈 올리기 키, 여러 개면 쉼표로)
+#   npx wrangler secret put ADMIN_KEY     (지우기용 관리자 키)

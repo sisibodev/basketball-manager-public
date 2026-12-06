@@ -1,0 +1,89 @@
+{
+  // NBA 2025-26 시즌 기준 샐러리캡 규정 (2023 CBA). 금액은 달러.
+  // 캡·사치세·에이프런은 공식 발표치, 최소 연봉·루키 스케일·트레이드 구간 경계는 근사치다. 필요하면 고쳐 쓴다.
+  "season": "2025-26",
+
+  "salaryCap": 154647000,
+  "minimumTeamSalary": 139182000,
+  "taxLine": 187895000,
+  "firstApron": 195945000,
+  "secondApron": 207824000,
+
+  // 최대 연봉 = 캡의 비율. 연차(years of service)에 따라 25% / 30% / 35%
+  "maxSalaryTiers": [
+    { "minYears": 0, "percentBp": 2500 },
+    { "minYears": 7, "percentBp": 3000 },
+    { "minYears": 10, "percentBp": 3500 }
+  ],
+
+  // 최소 연봉 (인덱스 = 연차, 마지막 값은 10년차 이상)
+  "minimumSalaries": [1272870, 2048494, 2296271, 2378876, 2461463, 2667947, 2874436, 3080921, 3287409, 3303774, 3634153],
+
+  // 1라운드 루키 스케일 첫해 연봉 (1~30순위, 스케일의 120%). 2라운드는 최소 연봉 계약
+  "rookieScale": [
+    13827000, 12372000, 11110000, 10017000, 9068000, 8241000, 7524000, 6898000, 6352000, 5968000,
+    5669000, 5386000, 5117000, 4861000, 4618000, 4387000, 4168000, 4001000, 3841000, 3687000,
+    3540000, 3398000, 3263000, 3132000, 3007000, 2939000, 2873000, 2808000, 2746000, 2729000
+  ],
+  "rookieContract": { "years": 4, "guaranteedYears": 2, "raiseBp": 500 },
+
+  "exceptions": {
+    "nonTaxpayerMle": 14104000,
+    "taxpayerMle": 5685000,
+    "roomException": 8781000,
+    "biAnnual": 5134000
+  },
+
+  "contracts": {
+    "maxRaiseBirdBp": 800,
+    "maxRaiseOtherBp": 500,
+    "maxYearsBird": 5,
+    "maxYearsOther": 4,
+    "birdRightsSeasons": 3,
+    // 슈퍼맥스(지정 베테랑): 소속 팀 재계약 + 프로 8년 이상 + 최근 3시즌 안에 MVP·올해의 수비수·파이널 MVP → 연차와 상관없이 캡의 35%까지
+    "designatedVeteranPctBp": 3500,
+    "designatedVeteranMinYears": 8
+  },
+
+  // 사치세: 세금 라인 초과분을 500만 달러 구간으로 나눠 구간별 세율. 표에 없는 구간은 마지막 세율 + incrementBp씩 증가
+  "tax": {
+    "bracketSize": 5000000,
+    "ratesBp": [15000, 17500, 25000, 32500],
+    "repeaterRatesBp": [25000, 27500, 35000, 42500],
+    "incrementBp": 5000
+  },
+
+  // 트레이드 샐러리 매칭 (캡을 넘는 팀). 보내는 연봉 X에 대해 받을 수 있는 최대 연봉:
+  //   X <= smallThreshold        → X × smallMultiplier + buffer
+  //   X <= largeThreshold        → X + midAddition
+  //   그 이상                     → X × largeMultiplier + buffer
+  // 트레이드 후 1차 에이프런 초과 팀은 X × firstApronMatch까지만, 2차 에이프런 초과 팀은 연봉 합치기(aggregation) 불가
+  "trade": {
+    "buffer": 250000,
+    "smallThreshold": 7500000,
+    "smallMultiplierBp": 20000,
+    "largeThreshold": 29000000,
+    "midAddition": 7500000,
+    "largeMultiplierBp": 12500,
+    "firstApronMatchBp": 10000
+  },
+
+  // 정규 시즌 로스터 13~15명. 오프시즌(드래프트·FA 기간)에는 offseasonMax까지 둘 수 있고 시즌 전에 15명으로 줄인다
+  "roster": { "min": 13, "max": 15, "offseasonMax": 21 },
+
+  // 드래프트: 2라운드. 플레이오프 탈락 팀이 로터리 대상이고 상위 lotteryPicks개 지명권을 추첨한다
+  // lotteryOddsPerMille = 성적 역순(최하위부터) 1순위 당첨 확률(천분율), 2019년 이후 NBA 확률표
+  "draft": {
+    "rounds": 2,
+    "lotteryPicks": 4,
+    "lotteryOddsPerMille": [140, 140, 140, 125, 105, 90, 75, 60, 45, 30, 20, 15, 10, 5],
+    "secondRoundYears": 2
+  },
+
+  // FA: rounds번에 걸쳐 제안을 받는다. 선수의 최저 수용 연봉은 라운드마다 askingDecayBp씩 내려가며 최초 요구액의 minAskingBp까지 떨어진다
+  "freeAgency": {
+    "rounds": 10,
+    "askingDecayBp": 500,
+    "minAskingBp": 6000
+  }
+}

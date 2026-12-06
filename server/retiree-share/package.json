@@ -1,0 +1,13 @@
+{
+  "name": "retiree-share",
+  "private": true,
+  "type": "module",
+  "description": "농구 선수 매니저 은퇴 선수 공유 서버 (Cloudflare Workers + D1)",
+  "scripts": {
+    "test": "node --test --no-warnings test/*.test.js",
+    "deploy": "npx wrangler deploy"
+  },
+  "engines": {
+    "node": ">=22.5"
+  }
+}

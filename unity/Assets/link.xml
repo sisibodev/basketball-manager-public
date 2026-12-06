@@ -1,0 +1,9 @@
+<!-- IL2CPP 코드 제거(managed stripping)에서 지키는 타입.
+     팩 JSON은 Newtonsoft가 리플렉션으로 PackDocument 속성 setter를 부르므로 지워지면 빈 팩이 읽힌다 -->
+<linker>
+  <assembly fullname="Basketball.Sim">
+    <type fullname="Basketball.Sim.Data.PackDocument" preserve="all" />
+    <type fullname="Basketball.Sim.Data.PackTeamDocument" preserve="all" />
+    <type fullname="Basketball.Sim.Data.PackPlayerDocument" preserve="all" />
+  </assembly>
+</linker>

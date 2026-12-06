@@ -1,0 +1,44 @@
+경기 재생 효과음 출처 (모두 CC0 또는 퍼블릭 도메인: 저작권 표시 없이 상업적으로도 쓸 수 있다)
+
+드리블  impactSoft_heavy_000~002.ogg
+        Kenney "Impact Sounds" (https://kenney.nl/assets/impact-sounds), CC0 1.0
+        받은 곳: https://github.com/drwhut/tabletop-club (game/Sounds/SoftHeavy)
+
+림      사운드 옵션에서 고른다
+        철제 림 (중간)  impactMetal_medium_000~002.ogg  (game/Sounds/Metal)
+        철제 림 (묵직)  impactMetal_heavy_000~002.ogg   (game/Sounds/MetalHeavy)
+        양철 (가벼움)   impactTin_medium_000~002.ogg    (game/Sounds/Tin)
+        백보드 (둔탁)   impactWood_heavy_000~002.ogg    (game/Sounds/WoodHeavy)
+        Kenney "Impact Sounds" (https://kenney.nl/assets/impact-sounds), CC0 1.0
+        받은 곳: https://github.com/drwhut/tabletop-club
+
+그물    cloth1.ogg, cloth3.ogg
+        Kenney "RPG Audio" (https://kenney.nl/assets/rpg-audio), CC0 1.0
+        받은 곳: https://github.com/godotengine/godot-benchmarks (supplemental/audio)
+
+휘슬    whistle.wav (원본의 첫 휘슬 0.5초만 잘라 씀)
+        "218318 splicesound referee-whistle-blow-gymnasium.wav" by SpliceSound, CC0 1.0
+        https://commons.wikimedia.org/wiki/File:218318_splicesound_referee-whistle-blow-gymnasium.wav
+
+버저    buzzer.wav
+        "Buzzer.wav" by David Pride, CC0 1.0
+        https://commons.wikimedia.org/wiki/File:Buzzer.wav
+
+박수    applause.ogg (게임에서 앞 3초만 씀)
+        "Applause i.ogg" by thore (PDSounds #406), Public domain
+        https://commons.wikimedia.org/wiki/File:Applause_i.ogg
+
+관중    crowd_loop.wav (원본 가운데 15초를 모노 24kHz로 줄이고 끝을 겹쳐 반복되게 만듦)
+        "360703 eguobyte large-crowd-medium-distance-stereo.wav" by eguobyte, CC0 1.0
+        https://commons.wikimedia.org/wiki/File:360703_eguobyte_large-crowd-medium-distance-stereo.wav
+
+덩크    dunk_body.wav (쿵 + 그물 + 체육관 울림. 림 소리는 사운드 옵션에서 고른 것을 겹친다)
+        이 프로젝트에서 코드로 직접 생성 (외부 음원 사용 안 함)
+
+드리블(새 소리)  dribble_new_000~004.wav (튕기는 소리 5번만 0.2초씩 잘라 씀)
+        "Basketball bounce.WAV" by cribbler, CC0 1.0
+        https://freesound.org/people/cribbler/sounds/396309/
+
+그물(새 소리)  swish_near_000~002.wav (골밑), swish_far_000~002.wav (중거리·3점·자유투), swish_dunk.wav (덩크)
+        원본을 소리별로 잘라 씀. "Basketball Net Swish Sound.wav" by Hann90, CC0 1.0
+        https://freesound.org/people/Hann90/sounds/518048/

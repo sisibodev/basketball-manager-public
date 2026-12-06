@@ -1,0 +1,21 @@
+bin/
+obj/
+artifacts/
+.vs/
+.idea/
+*.user
+TestResults/
+coverage/
+out/
+career-save*.json
+
+# 배포용 zip (GitHub Releases에 올린다)
+/Release/
+Docs/portfolio/tools/out/
+
+# 공개판: 실제 리그 자료는 비공개 저장소에만 둔다 (넣지 않는다)
+/data/packs/real.json
+/data/history/
+/tools/history/
+/unity/Assets/Resources/RealLeague/
+/unity/Assets/Resources/RealLeague.meta

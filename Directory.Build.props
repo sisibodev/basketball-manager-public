@@ -1,0 +1,9 @@
+<Project>
+  <PropertyGroup>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <Deterministic>true</Deterministic>
+    <!-- 빌드 결과를 저장소 루트 artifacts/로 모은다. src/Basketball.Sim에 bin·obj가 생기지 않아야
+         Unity가 그 폴더를 로컬 패키지로 그대로 쓸 수 있다 -->
+    <UseArtifactsOutput>true</UseArtifactsOutput>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    시뮬 코어. Unity로 옮길 수 있도록 netstandard2.1 + C# 9 범위만 사용하고
+    외부 패키지와 UnityEngine 참조를 두지 않는다 (TeamDefence.Sim의 noEngineReferences와 같은 원칙).
+  -->
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Basketball.Sim</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Basketball.Sim.Tests" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,57 @@
+{
+  // 테스트 기준 리그 (2026-11-08까지의 가상 리그 팩). 선수를 모두 생성하므로 시뮬·밸런스 테스트의 기준값이 이 팩에 맞춰져 있다. 배포 팩은 data/packs/fictional.json
+  // 배포용 기본 팩. 실존 구단 별명·선수 이름을 쓰지 않는다
+  "id": "fictional",
+  "firstNames": [
+    "Aaron", "Adrian", "Alex", "Andre", "Anthony", "Austin", "Blake", "Brandon", "Brian", "Caleb",
+    "Cameron", "Carter", "Chris", "Cody", "Colin", "Damon", "Darius", "Derek", "Devin", "Dominic",
+    "Dylan", "Elijah", "Eric", "Ethan", "Evan", "Gavin", "Grant", "Isaac", "Isaiah", "Jace",
+    "Jalen", "Jamal", "Jared", "Jason", "Jerome", "Jordan", "Josh", "Julian", "Justin", "Kai",
+    "Keith", "Kendall", "Kevin", "Kyle", "Lamar", "Landon", "Logan", "Lucas", "Malik", "Marcus",
+    "Mason", "Miles", "Nathan", "Nolan", "Omar", "Owen", "Quentin", "Reggie", "Ryan", "Terrence",
+    "Trevor", "Tyler", "Victor", "Wesley", "Xavier", "Zach"
+  ],
+  "lastNames": [
+    "Abbott", "Alston", "Barker", "Bennett", "Blackwell", "Bowman", "Brooks", "Caldwell", "Carver", "Chambers",
+    "Coleman", "Crawford", "Dalton", "Dawson", "Dixon", "Donovan", "Ellis", "Emerson", "Fleming", "Fowler",
+    "Gaines", "Garrison", "Gibbs", "Graves", "Hale", "Harmon", "Hayes", "Holloway", "Hudson", "Ingram",
+    "Jennings", "Keller", "Kendrick", "Lambert", "Lawson", "Lyons", "Maddox", "Marsh", "McCall", "Mercer",
+    "Monroe", "Nash", "Norwood", "Oakley", "Owens", "Parrish", "Pierce", "Porter", "Quinn", "Ramsey",
+    "Reed", "Rhodes", "Rowland", "Sanders", "Shelton", "Simmons", "Sloan", "Stanton", "Sutton", "Tate",
+    "Thornton", "Tillman", "Underwood", "Vance", "Vaughn", "Wade", "Walsh", "Warren", "Whitfield", "Wilder",
+    "Winslow", "Wolfe", "Yates", "York", "Zimmer"
+  ],
+  "teams": [
+    { "abbr": "PIT", "city": "Pittsburgh", "nickname": "Ironmen", "cityKo": "피츠버그", "nicknameKo": "아이언맨", "conference": "East", "primary": "#3A3F47", "secondary": "#E3A72F" },
+    { "abbr": "BAL", "city": "Baltimore", "nickname": "Harbormasters", "cityKo": "볼티모어", "nicknameKo": "하버마스터스", "conference": "East", "primary": "#1D3557", "secondary": "#E76F2E" },
+    { "abbr": "LOU", "city": "Louisville", "nickname": "Thoroughbreds", "cityKo": "루이빌", "nicknameKo": "서러브레즈", "conference": "East", "primary": "#8C1C2C", "secondary": "#C9A44C" },
+    { "abbr": "NSH", "city": "Nashville", "nickname": "Rhythm", "cityKo": "내슈빌", "nicknameKo": "리듬", "conference": "East", "primary": "#5B2C83", "secondary": "#F0B429" },
+    { "abbr": "CBS", "city": "Columbus", "nickname": "Comets", "cityKo": "콜럼버스", "nicknameKo": "코메츠", "conference": "East", "primary": "#1F4FA8", "secondary": "#9FB3C8" },
+    { "abbr": "BUF", "city": "Buffalo", "nickname": "Blizzard", "cityKo": "버펄로", "nicknameKo": "블리자드", "conference": "East", "primary": "#3E8EC4", "secondary": "#0F2340" },
+    { "abbr": "HFD", "city": "Hartford", "nickname": "Mariners", "cityKo": "하트퍼드", "nicknameKo": "매리너스", "conference": "East", "primary": "#0E6B6E", "secondary": "#E2C27A" },
+    { "abbr": "RIC", "city": "Richmond", "nickname": "Foxes", "cityKo": "리치먼드", "nicknameKo": "폭시즈", "conference": "East", "primary": "#C2541B", "secondary": "#2B2B2B" },
+    { "abbr": "CIN", "city": "Cincinnati", "nickname": "Riverboats", "cityKo": "신시내티", "nicknameKo": "리버보츠", "conference": "East", "primary": "#7A1E1E", "secondary": "#D9B26F" },
+    { "abbr": "RAL", "city": "Raleigh", "nickname": "Oaks", "cityKo": "롤리", "nicknameKo": "오크스", "conference": "East", "primary": "#2F5D34", "secondary": "#C8A25A" },
+    { "abbr": "MTL", "city": "Montreal", "nickname": "Voyageurs", "cityKo": "몬트리올", "nicknameKo": "보야저스", "conference": "East", "primary": "#B3222F", "secondary": "#1E2F5C" },
+    { "abbr": "STL", "city": "St. Louis", "nickname": "Archers", "cityKo": "세인트루이스", "nicknameKo": "아처스", "conference": "East", "primary": "#224B8F", "secondary": "#D4373C" },
+    { "abbr": "VAB", "city": "Virginia Beach", "nickname": "Gulls", "cityKo": "버지니아비치", "nicknameKo": "걸스", "conference": "East", "primary": "#5AA6C8", "secondary": "#F1C24B" },
+    { "abbr": "PRV", "city": "Providence", "nickname": "Anchors", "cityKo": "프로비던스", "nicknameKo": "앵커스", "conference": "East", "primary": "#13294B", "secondary": "#9AA5B1" },
+    { "abbr": "JAX", "city": "Jacksonville", "nickname": "Mantas", "cityKo": "잭슨빌", "nicknameKo": "만타스", "conference": "East", "primary": "#1B7F86", "secondary": "#F26B3A" },
+    { "abbr": "SEA", "city": "Seattle", "nickname": "Tides", "cityKo": "시애틀", "nicknameKo": "타이즈", "conference": "West", "primary": "#0B5E78", "secondary": "#7CC5B7" },
+    { "abbr": "LVJ", "city": "Las Vegas", "nickname": "Jackpots", "cityKo": "라스베이거스", "nicknameKo": "잭팟츠", "conference": "West", "primary": "#151515", "secondary": "#D4AF37" },
+    { "abbr": "SDS", "city": "San Diego", "nickname": "Surf", "cityKo": "샌디에이고", "nicknameKo": "서프", "conference": "West", "primary": "#0090B8", "secondary": "#F5A623" },
+    { "abbr": "VAN", "city": "Vancouver", "nickname": "Ravens", "cityKo": "밴쿠버", "nicknameKo": "레이븐스", "conference": "West", "primary": "#23262E", "secondary": "#7A4FB8" },
+    { "abbr": "KCS", "city": "Kansas City", "nickname": "Smoke", "cityKo": "캔자스시티", "nicknameKo": "스모크", "conference": "West", "primary": "#5E6670", "secondary": "#D9442B" },
+    { "abbr": "ABQ", "city": "Albuquerque", "nickname": "Roadrunners", "cityKo": "앨버커키", "nicknameKo": "로드러너스", "conference": "West", "primary": "#B5462C", "secondary": "#2F7C83" },
+    { "abbr": "SLS", "city": "Salt Lake", "nickname": "Summit", "cityKo": "솔트레이크", "nicknameKo": "서밋", "conference": "West", "primary": "#2E4F78", "secondary": "#8FB8DE" },
+    { "abbr": "AUS", "city": "Austin", "nickname": "Outlaws", "cityKo": "오스틴", "nicknameKo": "아웃로스", "conference": "West", "primary": "#4A2A1A", "secondary": "#E0B04A" },
+    { "abbr": "HNL", "city": "Honolulu", "nickname": "Breakers", "cityKo": "호놀룰루", "nicknameKo": "브레이커스", "conference": "West", "primary": "#0F8B8D", "secondary": "#F4D35E" },
+    { "abbr": "ANC", "city": "Anchorage", "nickname": "Aurora", "cityKo": "앵커리지", "nicknameKo": "오로라", "conference": "West", "primary": "#2A2F7A", "secondary": "#3FE0A3" },
+    { "abbr": "TUC", "city": "Tucson", "nickname": "Scorpions", "cityKo": "투손", "nicknameKo": "스콜피언스", "conference": "West", "primary": "#A0262E", "secondary": "#E8B44A" },
+    { "abbr": "OMA", "city": "Omaha", "nickname": "Stampede", "cityKo": "오마하", "nicknameKo": "스탬피드", "conference": "West", "primary": "#6B3E26", "secondary": "#D97A2B" },
+    { "abbr": "FRE", "city": "Fresno", "nickname": "Firebirds", "cityKo": "프레즈노", "nicknameKo": "파이어버즈", "conference": "West", "primary": "#D8431E", "secondary": "#FFC23C" },
+    { "abbr": "ELP", "city": "El Paso", "nickname": "Coyotes", "cityKo": "엘패소", "nicknameKo": "코요테스", "conference": "West", "primary": "#C08A3E", "secondary": "#3A2E2A" },
+    { "abbr": "BOI", "city": "Boise", "nickname": "Peaks", "cityKo": "보이시", "nicknameKo": "피크스", "conference": "West", "primary": "#2C6E49", "secondary": "#A7C4D9" }
+  ],
+  "players": []
+}

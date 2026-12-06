@@ -1,0 +1,7 @@
+{
+  "name": "com.sisibo.basketball.sim",
+  "version": "0.1.0",
+  "displayName": "Basketball Sim",
+  "description": "Deterministic basketball league simulation core (no UnityEngine references). Shared with the .NET CLI and tests.",
+  "unity": "6000.3"
+}

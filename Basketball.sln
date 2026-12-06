@@ -1,0 +1,50 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{6C9DF3E3-9524-4990-A7CC-DAFB7D406D86}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Basketball.Sim", "src\Basketball.Sim\Basketball.Sim.csproj", "{FC789113-6BFA-4851-8C6C-3262FBD325F4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Basketball.Sim.IO", "src\Basketball.Sim.IO\Basketball.Sim.IO.csproj", "{16368DF1-8019-4783-9321-2AEC118D63A5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Basketball.Cli", "src\Basketball.Cli\Basketball.Cli.csproj", "{23AC5427-CF0E-4522-A5B7-E86ADE467FE9}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{FB509955-BA31-40C6-8747-CA6C2DE05436}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Basketball.Sim.Tests", "tests\Basketball.Sim.Tests\Basketball.Sim.Tests.csproj", "{5C30B380-53B8-4948-A28D-54E8203DCB81}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FC789113-6BFA-4851-8C6C-3262FBD325F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FC789113-6BFA-4851-8C6C-3262FBD325F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FC789113-6BFA-4851-8C6C-3262FBD325F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FC789113-6BFA-4851-8C6C-3262FBD325F4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{16368DF1-8019-4783-9321-2AEC118D63A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{16368DF1-8019-4783-9321-2AEC118D63A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{16368DF1-8019-4783-9321-2AEC118D63A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{16368DF1-8019-4783-9321-2AEC118D63A5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{23AC5427-CF0E-4522-A5B7-E86ADE467FE9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{23AC5427-CF0E-4522-A5B7-E86ADE467FE9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{23AC5427-CF0E-4522-A5B7-E86ADE467FE9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{23AC5427-CF0E-4522-A5B7-E86ADE467FE9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5C30B380-53B8-4948-A28D-54E8203DCB81}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C30B380-53B8-4948-A28D-54E8203DCB81}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C30B380-53B8-4948-A28D-54E8203DCB81}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C30B380-53B8-4948-A28D-54E8203DCB81}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{FC789113-6BFA-4851-8C6C-3262FBD325F4} = {6C9DF3E3-9524-4990-A7CC-DAFB7D406D86}
+		{16368DF1-8019-4783-9321-2AEC118D63A5} = {6C9DF3E3-9524-4990-A7CC-DAFB7D406D86}
+		{23AC5427-CF0E-4522-A5B7-E86ADE467FE9} = {6C9DF3E3-9524-4990-A7CC-DAFB7D406D86}
+		{5C30B380-53B8-4948-A28D-54E8203DCB81} = {FB509955-BA31-40C6-8747-CA6C2DE05436}
+	EndGlobalSection
+EndGlobal
