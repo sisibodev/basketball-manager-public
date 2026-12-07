@@ -140,8 +140,7 @@ dotnet run --project src/Basketball.Cli -- trade --pack fictional --team LAS --w
 
 이름과 구단은 코드에 없고 `data/packs/*.json`에서 읽는다.
 
-- `fictional.json` — 가상 리그. 실제 도시에 새 구단 별명·컬러·선수 이름 (선수 능력은 real 팩에서 옮김). 마크·코트는 `unity/Assets/Resources/VirtualLeague`. 배포용 기본값
-- `parody.json` — 공개판에서는 가상 리그 팩과 같은 내용 (패러디 팩은 비공개 저장소에만 둔다)
+- `fictional.json` — 가상 리그. 실제 도시에 새 구단 별명·컬러·선수 이름. 마크·코트는 `unity/Assets/Resources/VirtualLeague`. 배포용 기본값
 
 `players`에 넣은 선수는 지정한 팀에 배치되고, 능력치는 `tier`(superstar/star/starter/role/bench)와 `strengths`/`weaknesses`로 생성된다. 나머지 로스터는 `firstNames`/`lastNames`로 자동 생성된다.
 

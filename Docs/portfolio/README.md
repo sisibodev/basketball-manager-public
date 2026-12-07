@@ -7,7 +7,7 @@
 
 ![경기 화면](Docs/portfolio/media/hero-game.gif)
 
-**[포트폴리오 문서](Docs/portfolio/portfolio.md)** · [소개 영상 (1분 15초)](Docs/portfolio/media/portfolio-trailer.mp4)
+**[포트폴리오 문서](Docs/portfolio/portfolio.md)** · [GitHub 저장소](https://github.com/sisibodev/basketball-manager-public) · [소개 영상 (1분 15초)](Docs/portfolio/media/portfolio-trailer.mp4)
 
 ## 하이라이트
 
