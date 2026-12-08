@@ -5,7 +5,7 @@
 
 ![경기 화면](Docs/portfolio/media/hero-game.gif)
 
-**[포트폴리오 문서](Docs/portfolio/portfolio.md)** · [개발 문서](Docs/development.md) · [소개 영상 (1분 15초)](Docs/portfolio/media/portfolio-trailer.mp4)
+**[게임 다운로드 (Windows)](https://github.com/sisibodev/basketball-manager-public/releases/latest)** · **[포트폴리오 문서](Docs/portfolio/portfolio.md)** · [개발 문서](Docs/development.md) · [소개 영상 (1분 15초)](Docs/portfolio/media/portfolio-trailer.mp4)
 
 ## 하이라이트
 
@@ -68,6 +68,7 @@ server/retiree-share    은퇴 선수 공유 서버 (Cloudflare Workers + D1)
 
 ## 실행
 
+- 바로 해 보기: [Releases](https://github.com/sisibodev/basketball-manager-public/releases/latest)에서 Windows용 zip을 받아 압축을 풀고 `BasketballManager.exe` 실행.
 - Unity 6000.3.11f1로 `unity/`를 열고 `Assets/Scenes/Home.unity`에서 Play.
 - 시뮬 테스트: `dotnet test tests/Basketball.Sim.Tests -c Release`
 - 리그 비교 시뮬: `dotnet run --project src/Basketball.Cli -c Release -- compare --pack fictional --games 1000 --seed 7`
