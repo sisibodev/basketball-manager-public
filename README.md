@@ -5,7 +5,7 @@
 
 ![경기 화면](Docs/portfolio/media/hero-game.gif)
 
-**[게임 다운로드 (Windows)](https://github.com/sisibodev/basketball-manager-public/releases/latest)** · **[포트폴리오 문서](Docs/portfolio/portfolio.md)** · [개발 문서](Docs/development.md) · [소개 영상 (1분 15초)](Docs/portfolio/media/portfolio-trailer.mp4)
+**[게임 다운로드 (Windows)](https://github.com/sisibodev/basketball-manager-public/releases/latest)** · **[포트폴리오 문서](Docs/portfolio/portfolio.md)** · [개발 문서](Docs/development.md) · [소개 영상 (1분 15초)](Docs/portfolio/media/portfolio-trailer.mp4) · [플레이 영상 (2분 33초)](https://github.com/sisibodev/basketball-manager-public/releases/download/v1.18.202611222/BasketballManager-gameplay.mp4)
 
 ## 하이라이트
 
